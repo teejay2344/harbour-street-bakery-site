@@ -1,4 +1,4 @@
-# Harbour Street Bakery Websit
+# Harbour Street Bakery Website
 
 A simple website for Harbour Street Bakery, a small neighbourhood bakery (fictional, for practice).
 
@@ -11,7 +11,7 @@ A simple website for Harbour Street Bakery, a small neighbourhood bakery (fictio
 ## Opening hours
 
 Monday to Saturday: 7:00 am - 6:00 pm
-Sunday: Closed
+Sunday: 8:00 am - 2:00 pm
 
 ## How to view
 
